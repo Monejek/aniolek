@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "aniolek",
+  "version": "1.0.0",
+  "name": "Aniolek",
+  "description": "Aniołek leci do góry po pokonaniu przeciwnika.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.aniolek.AniolekClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
